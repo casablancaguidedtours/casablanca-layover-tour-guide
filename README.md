@@ -38,3 +38,18 @@ These are planning estimates, not guarantees. Traffic, airport queues and your a
 ## About this guide
 
 Published by Casablanca Guided Tours for travellers planning a Casablanca layover tour from CMN in 2027. Use the planner link above to check your own flight times against the timing maths in this guide.
+
+
+## More Casablanca guides
+
+**Book this tour:** [Casablanca layover tours with Casablanca Guided Tours](https://www.casablancaguidedtours.com/casablanca-layover-tours)
+
+Planning more of your time in Casablanca? These guides from Casablanca Guided Tours may help:
+
+- [Casablanca shore excursions from the cruise port](https://casablancaguidedtours.github.io/casablanca-shore-excursion-guide/)
+- [Plan a Casablanca shore excursion](https://casablancaguidedtours.github.io/casablanca-shore-excursion-planner/)
+- [Casablanca airport transfers, explained](https://casablancaguidedtours.github.io/casablanca-airport-transfer-guide/)
+- [Visiting the Hassan II Mosque](https://casablancaguidedtours.github.io/casablanca-hassan-ii-mosque-guide/)
+- [A private driver in Casablanca](https://casablancaguidedtours.github.io/casablanca-private-driver-guide/)
+- [Casablanca family tours](https://casablancaguidedtours.github.io/casablanca-family-tour-guide/)
+- [Casablanca honeymoon tours](https://casablancaguidedtours.github.io/casablanca-honeymoon-tour-guide/)
